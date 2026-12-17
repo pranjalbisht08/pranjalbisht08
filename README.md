@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Pranjal Bisht</h1>
 <h3 align="center">A passionate full stack developer from India, intrigued in DSA and problem solving</h3>
 
-- 🌱 I’m currently learning **Express.js , Node.js**
+- 🌱 I’m currently learning **Machine Learning & Artificial Intelligence**
 
-- 💬 Ask me about **Python and JavaScript**
+- 💬 Ask me about **Python and C++**
 
 - 📫 How to reach me **pranjalbisht462@gmail.com**
 
